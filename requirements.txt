@@ -1,0 +1,21 @@
+# CORE INFRASTRUCTURE
+# ===================
+# I am using SQLAlchemy 2.0+ because the 1.x style is deprecated. 
+# We build for the future, not the past.
+sqlalchemy==2.0.23
+
+# DATABASE DRIVER
+# ===================
+# Standard driver for Postgres. Reliable.
+psycopg2-binary==2.9.9
+
+# MIGRATIONS
+# ===================
+# Alembic handles schema changes. 
+# I do not manually write "CREATE TABLE" statements like a caveman.
+alembic==1.13.0
+
+# CONFIGURATION
+# ===================
+# Secrets stay in .env. Hardcoding passwords is a novice mistake.
+python-dotenv==1.0.0
